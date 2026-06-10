@@ -8,7 +8,7 @@ A command-line guessing game built in Rust. The program generates a random numbe
 * **Interactive Loop:** Continues playing until you guess the correct answer.
 
 ## Credits & Documentation
-This project was built while following the official Rust documentation. For the full tutorial and code breakdown, see [The Rust Programming Language Book - Guessing Game](https://rust-lang.org).
+This project was built while following the official Rust documentation. For the full tutorial and code breakdown, see [The Rust Programming Language Book - Guessing Game](https://doc.rust-lang.org/book/ch02-00-guessing-game-tutorial.html).
 
 ## How to Run
 1. Make sure you have [Rust installed](https://rust-lang.org).
